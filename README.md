@@ -1,12 +1,14 @@
-# Matías Moreno — Portfolio
+# Matías Moreno — Portfolio (v1 archive)
 
-[![CI](https://github.com/matiasmorenog/mmoreno-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/matiasmorenog/mmoreno-portfolio/actions/workflows/ci.yml)
+[![CI](https://github.com/matiasmorenog/mmoreno-portfolio-v1/actions/workflows/ci.yml/badge.svg)](https://github.com/matiasmorenog/mmoreno-portfolio-v1/actions/workflows/ci.yml)
 
-Portfolio project built with Next.js + Material UI to showcase frontend skills, component architecture, filtering logic, testing, and CI best practices.
+Archived v1 of the portfolio (Next.js + Material UI). Full git history preserved after rename from `mmoreno-portfolio`.
 
-## Live Demo
+## Live
 
-- [mmoreno-portfolio.vercel.app](https://mmoreno-portfolio.vercel.app/)
+- Production (until cutover): [mmoreno-portfolio.vercel.app](https://mmoreno-portfolio.vercel.app/)
+- v1 archive alias: [mmoreno-portfolio-v1.vercel.app](https://mmoreno-portfolio-v1.vercel.app/)
+- Rewrite placeholder repo: [matiasmorenog/mmoreno-portfolio](https://github.com/matiasmorenog/mmoreno-portfolio)
 
 ## Tech Stack
 
@@ -54,10 +56,13 @@ npm run dev
 
 ## Deployment (Vercel)
 
-Production: [mmoreno-portfolio.vercel.app](https://mmoreno-portfolio.vercel.app) — Vercel project `mmoreno-portfolio` linked to this repo. Every push to `main` deploys automatically.
+Vercel project `mmoreno-portfolio` (team `tutemorenos-projects`) serves this codebase on:
+
+- https://mmoreno-portfolio.vercel.app (production until cutover)
+- https://mmoreno-portfolio-v1.vercel.app (explicit v1 archive)
+
+Linked GitHub repo after archive rename: `matiasmorenog/mmoreno-portfolio-v1`. Every push to `main` should deploy automatically once Git integration points at this repo.
 
 ## Badge Setup
 
-Badge is configured for this repository:
-
-`https://github.com/matiasmorenog/mmoreno-portfolio/actions/workflows/ci.yml/badge.svg`
+`https://github.com/matiasmorenog/mmoreno-portfolio-v1/actions/workflows/ci.yml/badge.svg`
